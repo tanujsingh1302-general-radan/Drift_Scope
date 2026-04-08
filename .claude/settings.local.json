@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ':*)",
+      "Bash(timeout 120 python -W ignore -c ':*)"
+    ]
+  }
+}

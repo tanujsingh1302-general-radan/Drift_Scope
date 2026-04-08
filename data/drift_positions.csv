@@ -1,0 +1,5 @@
+stream,drift_positions
+sine1,[50000]
+stagger,"[33333, 66666]"
+led,"[25000, 75000]"
+mixed,"[25000, 50000, 75000]"
